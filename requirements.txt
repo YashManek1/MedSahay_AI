@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-socketio
+google-cloud-firestore
+firebase-admin
+google-adk
+pydantic
+pydantic-settings
+python-dotenv
+twilio
+googlemaps
